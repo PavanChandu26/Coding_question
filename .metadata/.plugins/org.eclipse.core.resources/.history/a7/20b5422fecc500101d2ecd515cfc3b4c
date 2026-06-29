@@ -1,0 +1,21 @@
+package technicalcoding;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Map.Entry;
+
+public class Freq_string {
+public static void freq(String a) {
+	Map<Character,Integer>map=new HashMap<>();
+	for(char i:a.toCharArray()) {
+		map.put(i, map.getOrDefault(i, 0)+1);
+	}
+	for(Entry<Character, Integer> i:map.entrySet()) {
+		System.out.println(i.getKey()+" "+i.getValue());
+	}
+}
+	public static void main(String[] args) {
+freq("hat");
+	}
+
+}

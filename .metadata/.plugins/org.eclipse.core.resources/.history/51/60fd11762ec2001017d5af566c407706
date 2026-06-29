@@ -1,0 +1,21 @@
+package technicalcoding;
+
+import java.util.Arrays;
+
+public class Kthlargestelemet {
+	public int maximumnumber(int[]nums,int k){
+		Arrays.sort(nums);
+		
+		return nums[nums.length-k];
+		
+		
+	}
+
+	public static void main(String[] args) {
+		int[]nums= {1,2,3,6,5,7};
+		int k=2;
+		System.out.println(maximumnumber());
+
+	}
+
+}

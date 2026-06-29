@@ -1,0 +1,49 @@
+package String;
+public class SecondMostRepeated {
+
+    public static void main(String[] args) {
+
+        String str = "aabbbcccc";
+        char[] ch = str.toCharArray();
+
+        int max = 0;
+        int secondMax = 0;
+
+        char maxChar = ' ';
+        char secondMaxChar = ' ';
+
+        for (int i = 0; i < ch.length; i++) {
+
+            if (ch[i] == '0') {
+                continue;
+            }
+
+            int count = 1;
+
+            for (int j = i + 1; j < ch.length; j++) {
+
+                if (ch[i] == ch[j]) {
+                    count++;
+                    ch[j] = '0';
+                }
+            }
+
+            if (count > max) {
+
+                secondMax = max;
+                secondMaxChar = maxChar;
+
+                max = count;
+                maxChar = ch[i];
+
+            } else if (count > secondMax) {
+
+                secondMax = count;
+                secondMaxChar = ch[i];
+            }
+        }
+
+        System.out.println("Second Most Repeated Character = " + secondMaxChar);
+        System.out.println("Frequency = " + secondMax);
+    }
+}

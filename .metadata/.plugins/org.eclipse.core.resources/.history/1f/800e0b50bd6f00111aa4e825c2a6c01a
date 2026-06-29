@@ -1,0 +1,17 @@
+package Arrays;
+
+public class Remove_spaces {
+
+	public static void main(String[] args) {
+		
+		 
+		        String a = "pavan chandu java coder";
+		        String result = a.replace(" ", "");
+
+		        System.out.println(result);
+		    }
+		}
+
+	
+
+

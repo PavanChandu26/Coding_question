@@ -1,0 +1,25 @@
+package technicalcoding;
+
+public class Pairsum {
+	public  static void pair(int[]nums) {
+		int target=5;
+		int a=1;
+		for(int i =0;i<nums.length;i++) {
+			if(nums[i]+nums[a]==target) {
+				System.out.println(nums[i]+""+nums[a]);
+			}
+			else {
+				a++;
+			}
+		}
+		
+	}
+
+	public static void main(String[] args) {
+	int[]nums= {1,2,3,6};
+	
+	pair(nums);
+
+	}
+
+}

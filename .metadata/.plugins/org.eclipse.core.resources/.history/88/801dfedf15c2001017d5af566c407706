@@ -1,0 +1,27 @@
+package technicalcoding;
+
+public class Twosum {
+	public void twosum(int target, int[] nums) {
+		for (int i = 0; i < nums.length; i++) {
+			boolean found=false;
+			for (int j = i+1; j < nums.length; j++) {
+				if (nums[i] + nums[j] == target) {
+					System.out.println("i index"+nums[i] + " " +"j index " +nums[j]);
+					found=true;
+				} 
+			}
+			if(!found) {
+				System.out.println("not found");
+			}
+			
+		}
+	}
+
+	public static void main(String[] args) {
+	
+int nums[]= {1,2,3,4,5,6,7,8,9};
+int target=9;
+        Twosum ts=new Twosum();
+        ts.twosum(target, nums);
+}
+}

@@ -1,0 +1,13 @@
+package String;
+
+public class Reverseword {
+
+	public static void main(String[] args) {
+	String str=" the java is good programming";
+	String []word = str.split(" ");
+	 for(int i = word.length;i>=0;i--) {
+		 System.out.println(word[i]);
+	 }
+	}
+
+}

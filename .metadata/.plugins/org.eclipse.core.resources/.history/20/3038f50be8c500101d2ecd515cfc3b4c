@@ -1,0 +1,22 @@
+package technicalcoding;
+
+import java.util.Arrays;
+
+public class Anagram_String {
+	public static boolean anagramcheck(String a,String b) {
+		a.replace("//s", "").toLowerCase();
+		b.replace("//s", "").toLowerCase();
+		if(b.length()!=a.length()) {
+			return false; 
+			
+		}
+		char[]a1=a.toCharArray();
+		char[]b1=b.toCharArray();
+		Arrays.sort(a1);
+		Arrays.sort(b1);
+		return a1.equals(b1);
+	}
+	public static void main (String[]agrs) {
+		 System.out.println(anagramcheck("pavan","vanpa"));
+	}
+}

@@ -1,0 +1,24 @@
+package Arrays;
+
+public class Missing_number {
+
+	public static void main(String[] args) {
+		int[] arr= {10,20,30,50};
+		int estimated_sum=0;
+		int n=50;
+		int real_sum=n*(n+1)/2;
+		for(int nums:arr) {
+			estimated_sum +=nums;
+			if(estimated_sum!=real_sum) {
+				int missingnumber=real_sum-estimated_sum;
+				System.out.println("missing number is"+" "+missingnumber);
+			}
+			else {
+				System.out.println("no missing number");
+			}
+		}
+		
+	
+	}
+
+}

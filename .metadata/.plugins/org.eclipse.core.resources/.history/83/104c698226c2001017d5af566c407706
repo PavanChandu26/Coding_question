@@ -1,0 +1,24 @@
+package technicalcoding;
+
+public class Missingnumber {
+	public static int mn(int[]nums) {
+		int sum=0;
+		for(int i=0;i<nums.length;i++) {
+			sum+=nums[i];
+		}
+		int actualsum=(nums.length*(nums.length+1))/2;
+		int missingnumber=actualsum-sum;
+		return missingnumber;
+		
+	}
+
+	public static void main(String[] args) {
+		int[]nums= {1,2,4};
+		System.out.println(mn(nums));
+		
+		
+	
+	
+	}
+
+}

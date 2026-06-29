@@ -1,0 +1,29 @@
+package String;
+
+import java.util.ArrayList;
+import java.util.Iterator;
+
+public class Max_sub_String {
+	public static void main(String[] args) {
+		String str="abcabcbb";
+		int max_count=0;
+		ArrayList<Character>list=new ArrayList<>();
+		
+		for(int i=0;i<str.length();i++) {
+			list.clear();
+			for(int j=i;j<str.length();j++) {
+				char ch=str.charAt(j);
+				if(list.contains(ch)) {
+					break;
+				}
+				list.add(ch);
+			}
+			if(list.size()>max_count) {
+				max_count=list.size();
+			}
+			System.out.println("longest substring "+" "+list);
+		}
+		System.out.println("longest substring count is "+" "+max_count);
+	}
+}
+

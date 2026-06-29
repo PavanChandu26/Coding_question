@@ -1,0 +1,14 @@
+package technicalcoding;
+
+public class Count_words {
+	public static int count(String a) {
+		 return a.length();
+	}
+
+	public static void main(String[] args) {
+		String a = "pavanhandu";
+		int result = count(a);
+		System.out.println(result);
+	}
+
+}

@@ -1,0 +1,20 @@
+//4. Count Words in a Sentence
+//I love Java programming
+//Output: 4
+
+package String;
+
+public class Countofwords {
+
+	public static void main(String[] args) {
+		int count=0;
+		String str="I love Java programming";
+		String[] str1= str.split(" ");
+		System.out.println(str1.length);
+		for(int i=0;i<str1.length;i++) {
+			count++;
+		}
+	
+	}
+
+}

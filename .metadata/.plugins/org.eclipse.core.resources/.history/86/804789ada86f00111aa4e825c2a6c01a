@@ -1,0 +1,22 @@
+package String;
+
+public class LargestCommonSubstring {
+
+	public static void main(String[] args) {
+		String str1 = "abcdxyz";
+		String str2 = "xyzabcd";
+		String common=" ";
+		for(int i=0;i<str1.length();i++) {
+			for(int j=i+1;j<str2.length();j++) {
+			  String sub= str1.substring(i, j);
+			 if(str2.contains(sub) &&  sub.length()>common.length()) {
+				 common=sub;
+				 
+			 }
+		}
+	
+	}
+		System.out.println("common in string "+" "+ common);
+
+}
+}

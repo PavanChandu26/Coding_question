@@ -1,0 +1,21 @@
+package String;
+
+public class Palindromic_substring {
+
+	public static void main(String[] args) {
+		String str="abcabdd";
+		String max="";
+		for(int i=0;i<str.length();i++) {
+			for(int j =i;j<str.length();j++){
+				String sub = str.substring(i, j); //0,1
+				String rev = new StringBuilder(sub).reverse().toString(); //1,0
+				if(sub.equals(rev) && sub.length()>max.length()) {
+					max=sub;
+				}
+			}
+		}
+		System.out.println("palindromic sub string "+" "+ max); 
+		
+	}
+
+}

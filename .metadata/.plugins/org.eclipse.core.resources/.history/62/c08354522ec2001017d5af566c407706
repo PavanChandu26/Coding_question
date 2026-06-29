@@ -1,0 +1,18 @@
+package technicalcoding;
+
+import java.util.Arrays;
+
+public class Kthlargestelemet {
+
+    public static int largestnumber(int nums[], int k) {
+        Arrays.sort(nums);
+        return nums[nums.length - k];  // return kth largest element
+    }
+
+    public static void main(String[] args) {
+        int nums[] = {1, 2, 3, 4, 5, 8, 9, 6};
+        int k = 2;
+        int result = largestnumber(nums, k);
+        System.out.println("Kth Largest = " + result);
+    }
+}

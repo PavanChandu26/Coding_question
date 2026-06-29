@@ -1,0 +1,22 @@
+package technicalcoding;
+
+public class Palindrome_String {
+public  static void check(String a) {
+	String b="";
+	for(int i =a.length()-1;i>=0;i++) {
+	b=b+a.charAt(i);	
+	}
+	if(a.equalsIgnoreCase(b)) {
+		System.out.println("it is a palindrome ");
+	}
+	else {
+		System.out.println("not a palindrome");
+	}
+}
+	public static void main(String[] args) {
+     String a="dadmom";
+     check(a);
+     
+	}
+
+}

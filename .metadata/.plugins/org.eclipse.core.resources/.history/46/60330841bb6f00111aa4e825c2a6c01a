@@ -1,0 +1,27 @@
+package Arrays;
+
+public class Secondlargestelement {
+
+	public static void main(String[] args) {
+		
+		int[] a= {1,4,2,5,7,6,8};
+		int highest=0;
+		int secondhigest=0;
+		for(int i=0;i<a.length;i++) {
+			
+				if(a[i]>highest) {
+					highest=a[i];
+					secondhigest=highest;
+				}
+				
+				if(a[i] != highest && a[i]>secondhigest) {
+					secondhigest=a[i];
+				}
+			}
+		System.out.println("highest number is"+ highest);
+		System.out.println("lowest number is"+ lowest);
+		
+		}
+	}
+
+

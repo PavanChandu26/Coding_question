@@ -1,0 +1,23 @@
+package technicalcoding;
+
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Map.Entry;
+
+public class Duplicate_String_count {
+public static void count(String  a) {
+	Map<Character,Integer>map=new HashMap<>();
+	for(char c:a.toCharArray()) {
+		map.put(c,map.getOrDefault(c, 0)+1);
+		
+	}
+	for(Entry<Character, Integer> i: map.entrySet()) {
+		System.out.println(i.getKey()+""+i.getValue());
+	}
+}
+	public static void main(String[] args) {
+    count("pavancghandu");
+	}
+
+}

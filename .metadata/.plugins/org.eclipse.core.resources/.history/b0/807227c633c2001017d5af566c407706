@@ -1,0 +1,19 @@
+package technicalcoding;
+
+public class Reverseanarray {
+	public  static void reverse(int[]nums) {
+		for(int i=nums.length;i>=0;i--) {
+
+			System.out.println(nums[i]);
+		}
+		
+	}
+
+	public static void main(String[] args) {
+		int nums[]= {3,2,1,4,2,5,7,5,6};
+		
+		reverse(nums);
+
+	}
+
+}

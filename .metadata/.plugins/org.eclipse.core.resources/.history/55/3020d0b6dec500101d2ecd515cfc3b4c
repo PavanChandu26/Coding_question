@@ -1,0 +1,19 @@
+package technicalcoding;
+
+public class Reverse_a_String {
+public  static void reverse(String a) {
+	String b="";
+for(int i=a.length();i>0;i--) {
+	b=b+a.charAt(i);
+}
+	System.out.println(b);
+	
+	
+}
+public static void main(String[] args) {
+		String a= "pavanchandu";
+		reverse(a);
+		
+	}
+
+}

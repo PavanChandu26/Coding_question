@@ -1,0 +1,19 @@
+package String;
+
+public class IsomorphicString {
+ public static void main(String[]args) {
+	 String str="egg";
+	 String str2="add";
+	 boolean check =true;
+	 for(int i =0;i<str.length();i++){
+		 for(int j =0;j<str2.length();j++) {
+			 if( str.charAt(i)==str.charAt(j) && str2.charAt(i) != str2.charAt(j) ||
+					 str.charAt(i)!=str.charAt(j) && str2.charAt(i) == str2.charAt(j)) {
+				check=false;
+			 }
+			 System.out.println(check);
+		 }
+	 }
+	 
+ }
+}

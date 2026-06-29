@@ -1,0 +1,10 @@
+package String;
+
+public class LargestCommonSubstring {
+
+	public static void main(String[] args) {
+		  String str1 = "abcdxyz";
+	        String str2 = "xyzabcd";
+	}
+
+}

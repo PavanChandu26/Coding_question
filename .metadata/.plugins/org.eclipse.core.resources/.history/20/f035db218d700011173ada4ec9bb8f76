@@ -1,0 +1,28 @@
+package Arrays;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Map.Entry;
+
+public class Find_duplicates {
+
+	public static void main(String[] args) {
+		int nums[]= {1,2,3,1,2,3,5,6,7};
+		Map<Integer,Integer>map=new HashMap<>();
+		
+for(int n:nums) {
+	map.put(n, map.getOrDefault(n, 0)+1);
+}
+for(Entry<Integer, Integer> e:map.entrySet()) {
+	if(e.getValue()>1) {
+		System.out.println("dulicates are"+" "+e.getKey());
+	}
+	
+}
+//if(map.get(n)>1) {
+//	System.out.print(n);
+//}
+	}
+
+}
+
